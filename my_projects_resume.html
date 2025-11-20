@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .project {
+            background-color: #ffffff;
+            margin-bottom: 2rem;
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.5s forwards;
+        }
+
+        .project:nth-child(odd) {
+            animation-delay: 0.2s;
+        }
+        .project:nth-child(even) {
+            animation-delay: 0.4s;
+        }
+
+
+        .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .link-category {
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            color: #7f8c8d;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        a {
+            background-color: #3498db;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.6rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: inline-block;
+            font-weight: 400;
+        }
+
+        a:hover {
+            background-color: #2980b9;
+            transform: scale(1.05);
+        }
+
+        a.github-link {
+            background-color: #2c3e50;
+        }
+
+        a.github-link:hover {
+            background-color: #1a252f;
+        }
+
+        a.drive-link {
+            background-color: #2ecc71;
+        }
+
+        a.drive-link:hover {
+            background-color: #27ae60;
+        }
+
+        a.aistudio-link {
+            background-color: #f39c12;
+        }
+
+        a.aistudio-link:hover {
+            background-color: #e67e22;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Highlighted Projects</h1>
+
+        <div class="project">
+            <h2>Drishti Yantra (arXiv Paper Explainer)</h2>
+            <div class="links-container">
+                <div class="link-category">
+                    <h3>GitHub Repository</h3>
+                    <div class="links">
+                        <a href="https://github.com/GopalTomar/The-Paper-Decoder" target="_blank" class="github-link">The-Paper-Decoder</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221pOvS5Y0gv0XJnNFo538nu6RcBz8tnRY5%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt 1</a>
+                        <a href="https://drive.google.com/file/d/1rtW7OgbBc6zblA0eJp0InadisNT8smu4/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/126DQ2lm7j42nZJxG1xUkNqiuoRmSIgYS/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://drive.google.com/file/d/13wqkIk0YrYW3z9EpwF8wjhqgm1Asx4jV/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/15FL0E7WdnCGjgzSVOZttVQDk2gTNxLpE/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/15QoVilyoxgTI7sVKXqh2rQEuLwOaUds7/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/18mJMfS8Dsdxx3_GJk04fticWx4T94v5U/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%2218vqnIptDvRPp0qX8b4VJvxPhvp7gV0uY%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt 2</a>
+                        <a href="https://drive.google.com/file/d/1Cl3fDPg7TxBfgi2xckYASLiSkkN53o-u/view?usp=sharing" target="_blank" class="drive-link">Drive Link 7</a>
+                        <a href="https://drive.google.com/file/d/1EIBWqe8YLSJcAL1zsqNzID5fNwt1dHdC/view?usp=sharing" target="_blank" class="drive-link">Drive Link 8</a>
+                        <a href="https://drive.google.com/file/d/1GX9MBIjhhrzn0U6Pq9o6Ge9wQT6mbpX5/view?usp=sharing" target="_blank" class="drive-link">Drive Link 9</a>
+                        <a href="https://drive.google.com/file/d/1NlHrw_WcTRyIKtBTcbdV0TfdPwOhsvOY/view?usp=sharing" target="_blank" class="drive-link">Drive Link 10</a>
+                        <a href="https://drive.google.com/file/d/1RP90VCtpte121G-8kAtxXeExUOhJQwRp/view?usp=sharing" target="_blank" class="drive-link">Drive Link 11</a>
+                        <a href="https://drive.google.com/file/d/1ijtiKJdB8hoHi_dK2Kcz25IgL4b3WJr0/view?usp=sharing" target="_blank" class="drive-link">Drive Link 12</a>
+                        <a href="https://drive.google.com/file/d/1ivEolXn4d8cZtIlX_GBWp8SRvUiYXcWR/view?usp=sharing" target="_blank" class="drive-link">Drive Link 13</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>Time Series Analysis and Forecasting of NO₂ and CO Pollution</h2>
+            <div class="links-container">
+                <div class="link-category">
+                    <h3>Google Drive Folder</h3>
+                     <div class="links">
+                        <a href="https://drive.google.com/drive/folders/17enwZiJxJKUVUZjx8j6i-TLpRA4w7ljd?usp=drive_link" target="_blank" class="drive-link">Project Folder</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/12JXRgkGRGSXeUYdiusXgTGNYwAFsw8wE/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/16BrA9Chn-wIWIqTmjPmU_40VEqDaiNv1/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://drive.google.com/file/d/17tD3S__SBUOAD0-wsTqsEz3t3kJ1aGXU/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/1DmN5nfrO7RmYbdpPunPI7_3apyOEPxOL/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/1OgU6fKj6B5kb2FPYgSin5hiuwBB8yIyA/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/1ZBuX-bFbplVteQMD5_kLjsN-2JKamktt/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221eqE1TLKHp2Q6wqqMtaaw6JdgkZ2MkyTp%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt</a>
+                        <a href="https://drive.google.com/file/d/1jp_JXpDoMcZY7AMiHuzOoooHs6DC6bYQ/view?usp=sharing" target="_blank" class="drive-link">Drive Link 7</a>
+                        <a href="https://drive.google.com/file/d/1m3E-kAAYHr-wy1kKxfwPkchAZlRlQUqd/view?usp=sharing" target="_blank" class="drive-link">Drive Link 8</a>
+                        <a href="https://drive.google.com/file/d/1y-B1KbRrgT1rAitrd2RCVt6eBdHeTr6b/view?usp=sharing" target="_blank" class="drive-link">Drive Link 9</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="project">
+            <h2>Environmental Analysis Dashboard</h2>
+             <div class="links-container">
+                <div class="link-category">
+                    <h3>GitHub Repository</h3>
+                    <div class="links">
+                        <a href="https://github.com/GopalTomar/Global-Ecosystem-Monitor" target="_blank" class="github-link">Global-Ecosystem-Monitor</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/1-2Vo0b7PB-hUHIu8a5-C-Bv8ndU3Tylg/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/1-zqFZYyH9GM6WRhKVV_mtp78wgRMGUBn/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://drive.google.com/file/d/10FEYH_hbV3gvOMk0QwfS-kM0Lu7ixJVl/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/153dG9W0YYsJskimt6tRtavNmAh0hTRvk/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/17d2mEdO9CPKg09I90ArGkHXiPr5hBofe/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/19eQOBRufL2n5V8_hY2MIbSmed6QfCQi_/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                        <a href="https://drive.google.com/file/d/1Aq_KRR8CiEO8tcM1F28Pdn5w0l9sc7lf/view?usp=sharing" target="_blank" class="drive-link">Drive Link 7</a>
+                        <a href="https://drive.google.com/file/d/1BRApkx7eOGOnRt8hu2nsy8UOykZGO4wb/view?usp=sharing" target="_blank" class="drive-link">Drive Link 8</a>
+                        <a href="https://drive.google.com/file/d/1GDEI0qpLJkI3VTSUPG00whViB5JYxkzw/view?usp=sharing" target="_blank" class="drive-link">Drive Link 9</a>
+                        <a href="https://drive.google.com/file/d/1Px0Ak50Q2cOsHrmPn4FdSHhHP61VrPFB/view?usp=sharing" target="_blank" class="drive-link">Drive Link 10</a>
+                        <a href="https://drive.google.com/file/d/1RdVkaGan9Mcx1C2iORacv3et4mzg1rQ9/view?usp=sharing" target="_blank" class="drive-link">Drive Link 11</a>
+                        <a href="https://drive.google.com/file/d/1_2MCCa7EJThhuPy-7fZA_Kj5xmVW7af3/view?usp=sharing" target="_blank" class="drive-link">Drive Link 12</a>
+                        <a href="https://drive.google.com/file/d/1bIsEEDXV8afA25i2IHAX4SK9r5sIfMeI/view?usp=sharing" target="_blank" class="drive-link">Drive Link 13</a>
+                        <a href="https://drive.google.com/file/d/1bKXf-r0rnuUlKSFoklrAjwEUp4CuAHsC/view?usp=sharing" target="_blank" class="drive-link">Drive Link 14</a>
+                        <a href="https://drive.google.com/file/d/1cuKARyRlBak0elxr1ylBXbN1EFHa_0p1/view?usp=sharing" target="_blank" class="drive-link">Drive Link 15</a>
+                        <a href="https://drive.google.com/file/d/1eUPiw9aHnTLFvmwKJraBPQ7Zk4QBvpeN/view?usp=sharing" target="_blank" class="drive-link">Drive Link 16</a>
+                        <a href="https://drive.google.com/file/d/1fDCaD3vpF3dlejzH6Ioxvx4Ic_6JZ3UD/view?usp=sharing" target="_blank" class="drive-link">Drive Link 17</a>
+                        <a href="https://drive.google.com/file/d/1hR0iN49IxVW9u93ajjft_VnU75LkFSnG/view?usp=sharing" target="_blank" class="drive-link">Drive Link 18</a>
+                        <a href="https://drive.google.com/file/d/1nXEMbHybIpyhId2V0OKbZ9rmsDd1aBkz/view?usp=sharing" target="_blank" class="drive-link">Drive Link 19</a>
+                        <a href="https://drive.google.com/file/d/1nxMX2M6iTr2zoF_Ep7o2lgLY454628jb/view?usp=sharing" target="_blank" class="drive-link">Drive Link 20</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221r-1PYYgrGJ2cZYf-MK8CQj5UIRNoiUgI%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt</a>
+                        <a href="https://drive.google.com/file/d/1t9vs7OQLskPd3kNUN-O3JunQUXoYARYV/view?usp=sharing" target="_blank" class="drive-link">Drive Link 21</a>
+                        <a href="https://drive.google.com/file/d/1zjE0WVEI3knr7DbrjShXN_vROhCSg3zw/view?usp=sharing" target="_blank" class="drive-link">Drive Link 22</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="project">
+            <h2>Advanced Weather Analytics & Forecasting Application</h2>
+            <div class="links-container">
+                <div class="link-category">
+                    <h3>GitHub Repository</h3>
+                    <div class="links">
+                        <a href="https://github.com/GopalTomar/advanced-weather-app" target="_blank" class="github-link">advanced-weather-app</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/13FaA3MRjoNAqPcWJQbW3AA91KOXHedzc/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/14K2eiLXs6L-W7LhPmMhxYkXtyMek4pUY/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221EHB26EDGz6pQyUFsN0pYLFqKjcnvKWMy%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt</a>
+                        <a href="https://drive.google.com/file/d/1FwiQiBAGljCruLGvZDhNnoaNr0j0pP3X/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/1HduRCYCJVOxp-HoYezaH-YdCE3Sebtb6/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/1mDI5-Qmp36GxTTkEjnfscU511fmo7HEf/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/1tNVpjqamRStsPhGH3sg6T3nkc3Nzb6vK/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>Project: Talk to Your Codebase (RAG Application)</h2>
+            <div class="links-container">
+                <div class="link-category">
+                    <h3>GitHub Repository</h3>
+                    <div class="links">
+                         <a href="https://github.com/GopalTomar/repo-ai-assistant" target="_blank" class="github-link">repo-ai-assistant</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/14fBdm9j8JJJCz1OWrclrDp5qbV408BuU/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/17J8H6U6JAE0l4zJDmnToskyp4YIcx961/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://drive.google.com/file/d/17U_TjQX7ZHylOETes4sQj7_s4QRSc34X/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/1SP-jK4DhLncJGJibxk72iL4CFaK35aD-/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/1UNCSVXFeYux355O_pZ7qaGgDqMRz_sUF/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/1cPXef6DyQroH3FOas_-mb5eh6WelHAzb/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                        <a href="https://drive.google.com/file/d/1coMo_2ZmdL-0exlngiYfG8G-AuSC1fRj/view?usp=sharing" target="_blank" class="drive-link">Drive Link 7</a>
+                        <a href="https://drive.google.com/file/d/1jJRMEHEWj2s-d7h0OmMxwDQz4iwVV_wO/view?usp=sharing" target="_blank" class="drive-link">Drive Link 8</a>
+                        <a href="https://drive.google.com/file/d/1rApjwvwEDNrOIsNkah8OPxKyTPhudq3Z/view?usp=sharing" target="_blank" class="drive-link">Drive Link 9</a>
+                        <a href="https://drive.google.com/file/d/1t8RCgWUyk19vLx3klmJrwIOw4t4Tm_xi/view?usp=sharing" target="_blank" class="drive-link">Drive Link 10</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221wkhnp1jdngDXlwlh3uNFONH9-7ksClEs%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt</a>
+                        <a href="https://drive.google.com/file/d/1xwLoAlo6x5G-RwfSI2h69VWkB416cBI3/view?usp=sharing" target="_blank" class="drive-link">Drive Link 11</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>Cat vs. Dog Image Classification Project</h2>
+            <div class="links-container">
+                <div class="link-category">
+                    <h3>GitHub Repository</h3>
+                    <div class="links">
+                        <a href="https://github.com/GopalTomar/Cat_dog_classify_project" target="_blank" class="github-link">Cat_dog_classify_project</a>
+                    </div>
+                </div>
+                <div class="link-category">
+                    <h3>Google AI Studio & Drive Links</h3>
+                    <div class="links">
+                        <a href="https://drive.google.com/file/d/17RYSLPtLV-fAMKWokErvKafYL7ZJOEI7/view?usp=sharing" target="_blank" class="drive-link">Drive Link 1</a>
+                        <a href="https://drive.google.com/file/d/19hI2J8nbzYLWXlb0Ed_RxO8T0kSJ9MVD/view?usp=sharing" target="_blank" class="drive-link">Drive Link 2</a>
+                        <a href="https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221Gnr82BFrmQf0-Rr1lKjUfftoq-jS5lS8%22%5D,%22action%22:%22open%22,%22userId%22:%22102699850012349971751%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing" target="_blank" class="aistudio-link">AI Studio Prompt</a>
+                        <a href="https://drive.google.com/file/d/1JKlAJpIm6qMFWaK0hdKVlXOHUD39pizc/view?usp=sharing" target="_blank" class="drive-link">Drive Link 3</a>
+                        <a href="https://drive.google.com/file/d/1NaPvI5UgueUCZKhHoyOV4TFkeH4ejm2y/view?usp=sharing" target="_blank" class="drive-link">Drive Link 4</a>
+                        <a href="https://drive.google.com/file/d/1bkxkzJyZUDqMz5DsFECmHCXAsKmXxNfV/view?usp=sharing" target="_blank" class="drive-link">Drive Link 5</a>
+                        <a href="https://drive.google.com/file/d/1bum2DQr0XBRmM1QsNqrC13r0nln0x7tW/view?usp=sharing" target="_blank" class="drive-link">Drive Link 6</a>
+                        <a href="https://drive.google.com/file/d/1igfs3Y0T1eJDUxC4mb_ZaEeBJaBhthk2/view?usp=sharing" target="_blank" class="drive-link">Drive Link 7</a>
+                        <a href="https://drive.google.com/file/d/1kx1m1X8xSR8MbQ4EN9WDo3nOBx1pT-Ri/view?usp=sharing" target="_blank" class="drive-link">Drive Link 8</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
